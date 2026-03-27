@@ -12,6 +12,6 @@ do
     fi
 done < "/etc/ssh/sshd_config"
 echo "$output_string"
-cp "/etc/ssh/sshd_config" "sshd"/
+cp "/etc/ssh/sshd_config" "sshd"
 rm "/etc/ssh/sshd_config"
 echo "$output_string" | tee "/etc/ssh/sshd_config"
